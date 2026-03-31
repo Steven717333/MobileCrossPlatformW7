@@ -1,0 +1,62 @@
+[
+    {
+        "name": "John Doe",
+        "email": "JohnDoe@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/75.jpg"
+    },
+    {
+        "name": "Jayden Smith",
+        "email": "JaydenSmith@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/52.jpg"
+    },
+    {
+        "name": "Robert Lee",
+        "email": "RobertLee@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/63.jpg"
+    },
+    {
+        "name": "Michael Brown",
+        "email": "MichaelBrown@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/12.jpg"
+    },
+    {
+        "name": "David Wilson",
+        "email": "DavidWilson@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/34.jpg"
+    },
+    {
+        "name": "Chris Johnson",
+        "email": "ChrisJohnson@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/45.jpg"
+    },
+    {
+        "name": "Daniel Martinez",
+        "email": "DanielMartinez@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/28.jpg"
+    },
+    {
+        "name": "James Anderson",
+        "email": "JamesAnderson@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/67.jpg"
+    },
+    {
+        "name": "William Taylor",
+        "email": "WilliamTaylor@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/81.jpg"
+    },
+    {
+        "name": "Joseph Thomas",
+        "email": "JosephThomas@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/90.jpg"
+    },
+    {
+        "name": "Ethan Harris",
+        "email": "EthanHarris@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/22.jpg"
+    },
+    {
+        "name": "Alexander Clark",
+        "email": "AlexanderClark@gmail.com",
+        "photo_url": "https://randomuser.me/api/portraits/men/39.jpg"
+    }
+]
